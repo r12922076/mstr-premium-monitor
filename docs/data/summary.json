@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-11-28T04:28:41Z",
+  "generated_at": "2026-11-29T04:19:30Z",
   "fallback_used": false,
-  "summary": "The Strategy (MSTR) data shows a **high** negative premium to NAV, widening significantly by -24.10% over the last 30 observations. This widened discount occurred as the stock price experienced a substantial decline, mirroring broader market sentiment indicated by BTC's return. The current premium of -38.32% is near the lower end of its recent trading range."
+  "summary": "The MSTR DAT.co project exhibits a **high** negative premium to NAV, which has **widened** by 14.69% over the last 30 observations. This widening negative premium occurred while Bitcoin experienced a significant decrease, with the stock price also declining more sharply than its underlying NAV."
 }
