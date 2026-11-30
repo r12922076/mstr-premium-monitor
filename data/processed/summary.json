@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-11-30T04:21:17Z",
+  "generated_at": "2026-11-30T04:31:27Z",
   "fallback_used": false,
-  "summary": "The MicroStrategy (MSTR) DAT.co project shows a negative premium of -36.50%, which has widened by 14.69% over the last 30 days. This widening premium occurred alongside a significant decrease in Bitcoin's price and a steeper decline in MSTR's stock price. The current premium is considerably negative, indicating the stock is trading at a substantial discount to its net asset value."
+  "summary": "The MicroStrategy (MSTR) DAT.co project shows a **negative** premium of -36.50%, which has **widened** by 14.69% over the past 30 observations. This widening premium is occurring alongside a significant decline in Bitcoin's price, which saw a -26.55% return over the same period."
 }
