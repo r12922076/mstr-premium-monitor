@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-02T04:25:32Z",
+  "generated_at": "2026-12-02T04:35:52Z",
   "fallback_used": false,
-  "summary": "The Strategy (MSTR) investment vehicle shows a negative premium of -37.77% to its latest mNAV, representing a widening of the premium by -15.16% over the last 30 observations. This widening occurred as Bitcoin experienced a -27.27% return over the same period."
+  "summary": "The MSTR DAT.co project shows a negative premium of -37.77%, which has widened from -22.60% over the past 30 observations. This widening premium occurred as Bitcoin experienced a -27.27% return, with MSTR's stock price declining more significantly at -41.52%."
 }
