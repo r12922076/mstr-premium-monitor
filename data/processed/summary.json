@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-03T04:35:18Z",
+  "generated_at": "2026-12-04T04:16:49Z",
   "fallback_used": false,
-  "summary": "MicroStrategy's stock is currently trading at a **modest negative premium** to its net asset value, having widened by 13.44% over the past 30 observations. This widening occurred as the stock price declined more sharply than the Bitcoin price during the observed period."
+  "summary": "The premium to Net Asset Value (NAV) for Strategy (MSTR) has narrowed significantly to a high negative of -33.57% over the latest 30-day window. This widening of the negative premium occurred alongside a notable decrease in Bitcoin's price and a larger decline in the stock's own price."
 }
