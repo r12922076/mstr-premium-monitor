@@ -1,7 +1,7 @@
 {
-  "backend": "rule_based",
-  "model_id": null,
-  "generated_at": "2026-12-04T04:27:56Z",
-  "fallback_used": true,
-  "summary": "As of 2026-12-02, MSTR is trading at a discount to the Bitcoin-backed NAV proxy, with premium to NAV at -33.57% and mNAV at 0.66x. Over the last 30 observations, the premium has narrowed by 18.65%, compared with an average premium of -25.73%. During the same window, BTC moved -29.93% while MSTR moved -45.29%. [Fallback activated: ServerError]"
+  "backend": "gemini",
+  "model_id": "gemini-2.5-flash-lite",
+  "generated_at": "2026-12-05T04:18:14Z",
+  "fallback_used": false,
+  "summary": "The MicroStrategy (MSTR) data shows a negative premium to NAV of -37.36% as of December 3, 2026. This premium has widened significantly over the past 30 observations, decreasing by 20.87 percentage points. The stock's performance has been notably weaker than Bitcoin's during this recent window."
 }
