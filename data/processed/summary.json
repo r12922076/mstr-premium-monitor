@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-05T04:18:14Z",
+  "generated_at": "2026-12-05T04:28:02Z",
   "fallback_used": false,
-  "summary": "The MicroStrategy (MSTR) data shows a negative premium to NAV of -37.36% as of December 3, 2026. This premium has widened significantly over the past 30 observations, decreasing by 20.87 percentage points. The stock's performance has been notably weaker than Bitcoin's during this recent window."
+  "summary": "The premium for Strategy (MSTR) is currently negative and has widened significantly over the past 30 observations, moving from -16.49% to -37.36%. This widening premium occurred alongside a substantial decline in the stock price, which also outperformed the negative return of Bitcoin during the same period."
 }
