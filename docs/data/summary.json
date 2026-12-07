@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-06T04:28:04Z",
+  "generated_at": "2026-12-07T04:21:04Z",
   "fallback_used": false,
-  "summary": "The current premium to NAV for MSTR is a negative 33.87%, indicating a discount. This premium has widened significantly over the past 30 days, reflecting a substantial decline in both the stock and BTC prices. The mNAV remains at 0.66x."
+  "summary": "The MicroStrategy (MSTR) DAT.co project shows a current premium to NAV of -33.87%, which is a negative premium. This premium has widened from -16.12% over the last 30 days, mirroring a significant decline in Bitcoin's price over the same period. The stock's performance has also been notably negative."
 }
