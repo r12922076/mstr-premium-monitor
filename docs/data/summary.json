@@ -1,7 +1,7 @@
 {
-  "backend": "gemini",
-  "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-08T04:18:24Z",
-  "fallback_used": false,
-  "summary": "The Strategy (MSTR) fund's premium to NAV has widened significantly over the last 30 days, moving from -16.12% to -33.87%, indicating a high negative premium. This widening occurred as the fund's stock price experienced a substantial decline, outpacing the decrease in Bitcoin's price during the same period."
+  "backend": "rule_based",
+  "model_id": null,
+  "generated_at": "2026-12-08T04:29:10Z",
+  "fallback_used": true,
+  "summary": "As of 2026-12-04, MSTR is trading at a discount to the Bitcoin-backed NAV proxy, with premium to NAV at -33.87% and mNAV at 0.66x. Over the last 30 observations, the premium has narrowed by 17.75%, compared with an average premium of -27.06%. During the same window, BTC moved -44.05% while MSTR moved -55.89%. [Fallback activated: ServerError]"
 }
