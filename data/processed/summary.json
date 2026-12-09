@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-09T04:22:44Z",
+  "generated_at": "2026-12-09T04:33:20Z",
   "fallback_used": false,
-  "summary": "The strategy's premium to Net Asset Value (NAV) is currently high at -36.07%, and has widened significantly over the past 30 observations. This widening occurred as the stock experienced a substantial decline, outpacing the concurrent drop in Bitcoin's price."
+  "summary": "The MicroStrategy (MSTR) trust is currently trading at a **modest** negative premium of -36.07% to its NAV. This premium has **widened** significantly over the past 30 days, mirroring a substantial decline in Bitcoin's price and a larger percentage drop in the trust's stock value."
 }
