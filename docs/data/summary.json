@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-11T04:33:03Z",
+  "generated_at": "2026-12-12T04:21:29Z",
   "fallback_used": false,
-  "summary": "The MSTR DAT.co project shows a negative premium to NAV, currently at -35.25%, which has widened significantly over the past 30 observations. This widening occurred as Bitcoin experienced a substantial price decrease, outperforming the stock's return over the same period."
+  "summary": "The premium to NAV for the MSTR strategy has widened significantly to a high negative of -36.08% over the latest 30-day window, contrasting with a more modest negative premium at the start of the period. This widening occurred as the strategy's stock price declined more sharply than the price of Bitcoin during the same timeframe."
 }
