@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-13T04:21:57Z",
+  "generated_at": "2026-12-13T04:33:02Z",
   "fallback_used": false,
-  "summary": "The Strategy (MSTR) DAT.co project is currently trading at a **high negative premium** to its NAV, having **widened** significantly by -19.03% over the last 30 observations. This widening premium occurred alongside a notable decrease in Bitcoin's price and a larger decline in the stock's price over the same period."
+  "summary": "The premium to NAV for MSTR currently stands at a high negative (-40.30%), having widened significantly by 19.03% over the past 30 observations. This widening premium occurred alongside a substantial decline in both the BTC price and the stock price during the same period."
 }
