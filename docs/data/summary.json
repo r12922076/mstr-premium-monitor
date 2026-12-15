@@ -1,7 +1,7 @@
 {
-  "backend": "rule_based",
-  "model_id": null,
-  "generated_at": "2026-12-14T04:36:42Z",
-  "fallback_used": true,
-  "summary": "As of 2026-12-11, MSTR is trading at a discount to the Bitcoin-backed NAV proxy, with premium to NAV at -40.30% and mNAV at 0.60x. Over the last 30 observations, the premium has narrowed by 19.03%, compared with an average premium of -30.36%. During the same window, BTC moved -39.21% while MSTR moved -53.90%. [Fallback activated: ServerError]"
+  "backend": "gemini",
+  "model_id": "gemini-2.5-flash-lite",
+  "generated_at": "2026-12-15T04:23:04Z",
+  "fallback_used": false,
+  "summary": "The MSTR DAT.co project shows a **high negative premium** of -40.30% as of December 11, 2026, which has **widened significantly** by 19.03% over the last 30 observations. This widening occurred alongside a substantial drop in Bitcoin's price, which declined by 39.21%, and the stock itself depreciated by 53.90% during the same period."
 }
