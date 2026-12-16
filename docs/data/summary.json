@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-15T04:33:43Z",
+  "generated_at": "2026-12-16T04:16:49Z",
   "fallback_used": false,
-  "summary": "The MicroStrategy strategy shows a **high** negative premium to NAV (-40.30%), which has **widened** significantly over the past 30 observations (-19.03% change). This widening occurred alongside a substantial decrease in the stock price, which underperformed Bitcoin's return during the same period."
+  "summary": "The MSTR corporate structure exhibits a high negative premium to NAV, which has widened significantly over the past 30 observations. This widening premium appears to be correlated with the recent decline in Bitcoin's price."
 }
