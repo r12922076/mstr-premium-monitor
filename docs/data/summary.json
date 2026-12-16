@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-16T04:16:49Z",
+  "generated_at": "2026-12-16T04:27:27Z",
   "fallback_used": false,
-  "summary": "The MSTR corporate structure exhibits a high negative premium to NAV, which has widened significantly over the past 30 observations. This widening premium appears to be correlated with the recent decline in Bitcoin's price."
+  "summary": "The MicroStrategy (MSTR) product's premium to NAV is currently negative and has narrowed significantly over the past 30 observations, moving from -20.57% to -39.82%. This widening of the negative premium occurred alongside a substantial decline in Bitcoin's price."
 }
