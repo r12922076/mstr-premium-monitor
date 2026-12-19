@@ -5,7 +5,7 @@
     "ticker": "MSTR",
     "btc_ticker": "BTC-USD",
     "currency": "USD",
-    "last_updated": "2026-12-18T04:27:21Z",
+    "last_updated": "2026-12-19T04:17:15Z",
     "methodology_version": "v1",
     "holdings_as_of": "2025-03-31",
     "btc_holdings": 528185.0,
@@ -13,16 +13,16 @@
     "notes": "Update btc_holdings and shares_outstanding manually from public company disclosures before final submission if needed.",
     "source_note": "This project tracks a Bitcoin-backed NAV proxy, not full enterprise NAV.",
     "latest_observation": {
-      "date": "2026-12-16",
-      "btc_close": 43988.539062,
-      "mstr_close": 53.630001,
-      "btc_nav_total": 23234086504.726562,
-      "btc_nav_per_share": 94.447506,
-      "mnav": 0.567829,
-      "premium_to_nav": -0.432171,
-      "premium_to_nav_pct": -43.217134,
-      "mnav_30d_ma": 0.675397,
-      "premium_30d_ma": -0.324603
+      "date": "2026-12-17",
+      "btc_close": 44772.535156,
+      "mstr_close": 58.799999,
+      "btc_nav_total": 23648181481.503906,
+      "btc_nav_per_share": 96.130819,
+      "mnav": 0.611666,
+      "premium_to_nav": -0.388334,
+      "premium_to_nav_pct": -38.833352,
+      "mnav_30d_ma": 0.668263,
+      "premium_30d_ma": -0.331737
     }
   },
   "series": [
@@ -8941,6 +8941,18 @@
       "premium_to_nav_pct": -43.217134,
       "mnav_30d_ma": 0.675397,
       "premium_30d_ma": -0.324603
+    },
+    {
+      "date": "2026-12-17",
+      "btc_close": 44772.535156,
+      "mstr_close": 58.799999,
+      "btc_nav_total": 23648181481.503906,
+      "btc_nav_per_share": 96.130819,
+      "mnav": 0.611666,
+      "premium_to_nav": -0.388334,
+      "premium_to_nav_pct": -38.833352,
+      "mnav_30d_ma": 0.668263,
+      "premium_30d_ma": -0.331737
     }
   ]
 }
