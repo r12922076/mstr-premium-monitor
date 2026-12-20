@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-20T04:16:41Z",
+  "generated_at": "2026-12-20T04:26:36Z",
   "fallback_used": false,
-  "summary": "The MicroStrategy (MSTR) Digital Asset Trust currently exhibits a **high** negative premium to NAV, indicating the trust's market price is significantly below its net asset value. This premium has **widened** considerably over the past 30 days, reflecting a greater discount than the average observed during this period. This widening negative premium occurred alongside a substantial decline in both the trust's stock price and the price of Bitcoin."
+  "summary": "The MSTR DAT.co project shows a negative premium of -39.72%, which has widened significantly over the past 30 observations. This widening premium occurred alongside a substantial decrease in Bitcoin's price and a greater decline in the stock's price."
 }
