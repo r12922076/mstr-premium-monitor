@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-23T04:18:49Z",
+  "generated_at": "2026-12-23T04:28:43Z",
   "fallback_used": false,
-  "summary": "The MSTR trust is currently trading at a significant negative premium of -39.97% to its Net Asset Value (NAV), indicating a widened discount over the recent 30-day window. This widening is observed against a backdrop of considerable volatility in both the trust's stock price and the price of Bitcoin, which experienced substantial declines during the same period."
+  "summary": "The Strategy (MSTR) fund's premium to NAV is currently a high negative (-39.97%), having narrowed significantly (-17.73%) over the last 30 days. This widening in the discount occurred alongside a substantial decrease in Bitcoin's price, which also experienced a negative return during the same period."
 }
