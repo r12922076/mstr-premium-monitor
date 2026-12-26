@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-25T04:29:19Z",
+  "generated_at": "2026-12-26T04:17:24Z",
   "fallback_used": false,
-  "summary": "The MSTR closed at a **high** discount to its net asset value, with the premium narrowing over the last 30 observations. This discount widened relative to the recent Bitcoin price performance."
+  "summary": "The MSTR strategy has a negative premium of -37.60%, which widened by 12.29% over the last 30 days. This widening premium movement occurred as the BTC price experienced a significant decline of -31.05% over the same period."
 }
