@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-26T04:17:24Z",
+  "generated_at": "2026-12-26T04:27:43Z",
   "fallback_used": false,
-  "summary": "The MSTR strategy has a negative premium of -37.60%, which widened by 12.29% over the last 30 days. This widening premium movement occurred as the BTC price experienced a significant decline of -31.05% over the same period."
+  "summary": "The Strategy (MSTR) discount to NAV has widened to a high negative premium of -37.60% over the recent 30-day period, reflecting a -12.29% change. This widening occurred as Bitcoin's price decreased by 31.05%, while MSTR's stock price saw a larger decline of 42.40%."
 }
