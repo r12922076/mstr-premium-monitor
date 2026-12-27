@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-27T04:18:01Z",
+  "generated_at": "2026-12-27T04:28:10Z",
   "fallback_used": false,
-  "summary": "The company's premium to Net Asset Value (NAV) is currently a modest negative -37.60%, widening by 12.29% over the recent 30-day observation period. This widening occurred as the stock price declined more significantly than the Net Asset Value, which itself was influenced by a notable decrease in Bitcoin's price during the same window."
+  "summary": "The company's premium to Net Asset Value (NAV) is currently a modest negative at -37.60%, having narrowed by 12.29% over the past 30 days. This widening occurred alongside a significant BTC price decrease, with both the stock and BTC experiencing substantial negative returns during the observation period."
 }
