@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-26T04:27:43Z",
+  "generated_at": "2026-12-27T04:18:01Z",
   "fallback_used": false,
-  "summary": "The Strategy (MSTR) discount to NAV has widened to a high negative premium of -37.60% over the recent 30-day period, reflecting a -12.29% change. This widening occurred as Bitcoin's price decreased by 31.05%, while MSTR's stock price saw a larger decline of 42.40%."
+  "summary": "The company's premium to Net Asset Value (NAV) is currently a modest negative -37.60%, widening by 12.29% over the recent 30-day observation period. This widening occurred as the stock price declined more significantly than the Net Asset Value, which itself was influenced by a notable decrease in Bitcoin's price during the same window."
 }
