@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-29T04:38:14Z",
+  "generated_at": "2026-12-30T04:18:49Z",
   "fallback_used": false,
-  "summary": "This MSTR DAT.co project shows a **high negative premium** to NAV of -37.60%, which has **widened** by -12.29% over the past 30 observations. The stock's recent performance has underperformed Bitcoin, mirroring the widening of its discount."
+  "summary": "The MicroStrategy (MSTR) DAT.co project shows a significant negative premium of -39.50% to its NAV. This premium has widened by -15.68% over the last 30 observations, moving from -23.83% to its current level, and is currently at the lower end of its recent trading range. The stock's performance over the same period saw a return of -43.02%, mirroring the decline in Bitcoin's price which returned -28.26%."
 }
