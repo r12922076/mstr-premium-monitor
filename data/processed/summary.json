@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2026-12-31T04:29:14Z",
+  "generated_at": "2027-01-01T04:18:46Z",
   "fallback_used": false,
-  "summary": "MicroStrategy's latest premium to Net Asset Value (NAV) is negative and has widened over the past 30 observations. The current premium is -39.29%, down from -26.01% at the start of the window, a significant decrease relative to the BTC price decline of -25.94%. This widened negative premium occurred as the stock price also experienced a considerable decline."
+  "summary": "The MSTR strategy's premium to Net Asset Value (NAV) is currently negative at -41.78%, having widened by 11.04% over the last 30 observations. This premium movement occurred alongside a significant decrease in Bitcoin's price, which fell by 23.05% during the same period."
 }
