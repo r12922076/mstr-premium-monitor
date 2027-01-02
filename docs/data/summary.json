@@ -1,7 +1,7 @@
 {
   "backend": "gemini",
   "model_id": "gemini-2.5-flash-lite",
-  "generated_at": "2027-01-02T04:17:12Z",
+  "generated_at": "2027-01-02T04:27:17Z",
   "fallback_used": false,
-  "summary": "The MicroStrategy strategy has a negative premium to NAV of -39.47%, which has narrowed by 6.26% over the last 30 days. This narrowing occurred alongside a significant decline in Bitcoin's price, suggesting some correlation between the strategy's discount and BTC's performance."
+  "summary": "MicroStrategy's premium to its NAV remains negative, standing at -39.47%, indicating a discount. This discount widened slightly over the recent 30-day window, mirroring a period of significant decline in both the stock price and the price of Bitcoin."
 }
